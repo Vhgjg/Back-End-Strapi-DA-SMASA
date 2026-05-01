@@ -38,5 +38,9 @@
   "strapi": {
     "uuid": "bd68e1d0-a362-454f-bf74-9721841962d7",
     "installId": "eb193716922eb49966c6ac91b398f66576d3224a323fc30d6be6a2096980cb29"
+  },
+  "optionalDependencies": {
+    "@swc/core-linux-x64-gnu": "^1.15.32",
+    "@swc/core-linux-x64-musl": "^1.15.32"
   }
 }
